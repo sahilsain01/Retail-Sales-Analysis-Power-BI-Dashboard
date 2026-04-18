@@ -24,10 +24,10 @@ Python · MySQL · Power BI · Excel
 - Page 3 — Product Drill-Through (Product-level Sales, Target, Exposure Gap)
 
 ## Project Structure
-├── main.py               # Data generation & cleaning
-├── sql_queries.sql       # MySQL queries
-├── cleaned_sales.csv     # Cleaned dataset
-├── geo_analysis.csv      # Geo segmentation output
+- main.py               # Data generation & cleaning
+- sql_queries.sql       # MySQL queries
+- cleaned_sales.csv     # Cleaned dataset
+- geo_analysis.csv      # Geo segmentation output
 
 
 ## Why This Project Matters
